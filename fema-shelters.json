@@ -3,7 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a255bfe83f_1ffc",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a255bfe83f_2e90",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -13,7 +13,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2124853,
+        "objectid": 2124860,
         "SHELTER_ID": 368580,
         "SHELTER_NAME": "McGee Park",
         "ADDRESS": "41 Road 5568",
@@ -47,7 +47,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a255bfe83f_1ffd",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a255bfe83f_2e91",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -57,7 +57,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2124854,
+        "objectid": 2124861,
         "SHELTER_ID": 368631,
         "SHELTER_NAME": "New Life Church - Siloam Springs",
         "ADDRESS": "1611 Cheri Whitlock Dr",
@@ -91,7 +91,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a255bfe83f_1ffe",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a255bfe83f_2e92",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -101,7 +101,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2124855,
+        "objectid": 2124862,
         "SHELTER_ID": 368628,
         "SHELTER_NAME": "Glouchester-Matthews Humane Society",
         "ADDRESS": "6620 Jackson Ln",
@@ -135,7 +135,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a255bfe83f_1fff",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a255bfe83f_2e93",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -145,7 +145,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2124856,
+        "objectid": 2124863,
         "SHELTER_ID": 368630,
         "SHELTER_NAME": "John Knox Presbyterian Church",
         "ADDRESS": "3000 N High School Rd",
@@ -179,51 +179,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a255bfe83f_2000",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -94.5135,
-          36.1907
-        ]
-      },
-      "geometry_name": "SHAPE",
-      "properties": {
-        "objectid": 2124857,
-        "SHELTER_ID": 368629,
-        "SHELTER_NAME": "Siloam Springs High School",
-        "ADDRESS": "700 N Progress Ave",
-        "CITY": "Siloam Springs",
-        "STATE": "AR",
-        "ZIP": "72761",
-        "SHELTER_STATUS": "OPEN",
-        "EVACUATION_CAPACITY": null,
-        "POST_IMPACT_CAPACITY": null,
-        "TOTAL_POPULATION": 7,
-        "HOURS_OPEN": null,
-        "HOURS_CLOSE": null,
-        "ORG_NAME": "ARC Partner",
-        "ORG_ID": 126165,
-        "MATCH_TYPE": null,
-        "SE_ANNO_CAD_DATA": null,
-        "SUBFACILITY_CODE": "GENPOPSHEL",
-        "ADA_COMPLIANT": null,
-        "PET_ACCOMMODATIONS_CODE": null,
-        "WHEELCHAIR_ACCESSIBLE": null,
-        "LATITUDE": null,
-        "LONGITUDE": null,
-        "GDB_GEOMATTR_DATA": null
-      },
-      "bbox": [
-        -94.5135,
-        36.1907,
-        -94.5135,
-        36.1907
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a255bfe83f_2001",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a255bfe83f_2e94",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -233,7 +189,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2124858,
+        "objectid": 2124864,
         "SHELTER_ID": 368632,
         "SHELTER_NAME": "Fuente de Vida Church",
         "ADDRESS": "729 St John St",
@@ -267,7 +223,51 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a255bfe83f_2002",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a255bfe83f_2e95",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.5135,
+          36.1907
+        ]
+      },
+      "geometry_name": "SHAPE",
+      "properties": {
+        "objectid": 2124865,
+        "SHELTER_ID": 368629,
+        "SHELTER_NAME": "Siloam Springs High School",
+        "ADDRESS": "700 N Progress Ave",
+        "CITY": "Siloam Springs",
+        "STATE": "AR",
+        "ZIP": "72761",
+        "SHELTER_STATUS": "OPEN",
+        "EVACUATION_CAPACITY": null,
+        "POST_IMPACT_CAPACITY": null,
+        "TOTAL_POPULATION": 7,
+        "HOURS_OPEN": null,
+        "HOURS_CLOSE": null,
+        "ORG_NAME": "ARC Partner",
+        "ORG_ID": 126165,
+        "MATCH_TYPE": null,
+        "SE_ANNO_CAD_DATA": null,
+        "SUBFACILITY_CODE": "GENPOPSHEL",
+        "ADA_COMPLIANT": null,
+        "PET_ACCOMMODATIONS_CODE": null,
+        "WHEELCHAIR_ACCESSIBLE": null,
+        "LATITUDE": null,
+        "LONGITUDE": null,
+        "GDB_GEOMATTR_DATA": null
+      },
+      "bbox": [
+        -94.5135,
+        36.1907,
+        -94.5135,
+        36.1907
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a255bfe83f_2e96",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -277,7 +277,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2124859,
+        "objectid": 2124866,
         "SHELTER_ID": 368633,
         "SHELTER_NAME": "Snug Harbor Elementary School",
         "ADDRESS": "333 Palmer St",
@@ -313,7 +313,7 @@
   "totalFeatures": 7,
   "numberMatched": 7,
   "numberReturned": 7,
-  "timeStamp": "2026-12-08T15:11:22.969Z",
+  "timeStamp": "2026-12-08T15:36:28.758Z",
   "crs": {
     "type": "name",
     "properties": {
