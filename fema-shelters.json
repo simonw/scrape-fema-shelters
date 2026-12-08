@@ -3,7 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a253314e13_6f8b",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a253314e13_7b1b",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -13,7 +13,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2124620,
+        "objectid": 2124638,
         "SHELTER_ID": 368580,
         "SHELTER_NAME": "McGee Park",
         "ADDRESS": "41 Road 5568",
@@ -47,7 +47,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a253314e13_6f8c",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a253314e13_7b1c",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -57,7 +57,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2124621,
+        "objectid": 2124639,
         "SHELTER_ID": 368619,
         "SHELTER_NAME": "Outside-McGee Park",
         "ADDRESS": "41 Road 5568",
@@ -91,51 +91,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a253314e13_6f8d",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -92.3381,
-          34.769
-        ]
-      },
-      "geometry_name": "SHAPE",
-      "properties": {
-        "objectid": 2124622,
-        "SHELTER_ID": 367029,
-        "SHELTER_NAME": "Calvary Baptist Church",
-        "ADDRESS": "5700 Cantrell Rd",
-        "CITY": "Little Rock",
-        "STATE": "AR",
-        "ZIP": "72207",
-        "SHELTER_STATUS": "OPEN",
-        "EVACUATION_CAPACITY": null,
-        "POST_IMPACT_CAPACITY": null,
-        "TOTAL_POPULATION": 7,
-        "HOURS_OPEN": null,
-        "HOURS_CLOSE": null,
-        "ORG_NAME": "0",
-        "ORG_ID": 119230,
-        "MATCH_TYPE": null,
-        "SE_ANNO_CAD_DATA": null,
-        "SUBFACILITY_CODE": "EMEREVAC",
-        "ADA_COMPLIANT": null,
-        "PET_ACCOMMODATIONS_CODE": null,
-        "WHEELCHAIR_ACCESSIBLE": null,
-        "LATITUDE": null,
-        "LONGITUDE": null,
-        "GDB_GEOMATTR_DATA": null
-      },
-      "bbox": [
-        -92.3381,
-        34.769,
-        -92.3381,
-        34.769
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a253314e13_6f8e",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a253314e13_7b1d",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -145,7 +101,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2124623,
+        "objectid": 2124640,
         "SHELTER_ID": 368631,
         "SHELTER_NAME": "New Life Church - Siloam Springs",
         "ADDRESS": "1611 Cheri Whitlock Dr",
@@ -179,7 +135,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a253314e13_6f8f",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a253314e13_7b1e",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -189,7 +145,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2124624,
+        "objectid": 2124641,
         "SHELTER_ID": 368630,
         "SHELTER_NAME": "John Knox Presbyterian Church",
         "ADDRESS": "3000 N High School Rd",
@@ -223,7 +179,51 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a253314e13_6f90",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a253314e13_7b1f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4677,
+          40.5922
+        ]
+      },
+      "geometry_name": "SHAPE",
+      "properties": {
+        "objectid": 2124642,
+        "SHELTER_ID": 368632,
+        "SHELTER_NAME": "Fuente de Vida Church",
+        "ADDRESS": "729 St John St",
+        "CITY": "Allentown",
+        "STATE": "PA",
+        "ZIP": "18103",
+        "SHELTER_STATUS": "OPEN",
+        "EVACUATION_CAPACITY": null,
+        "POST_IMPACT_CAPACITY": null,
+        "TOTAL_POPULATION": 23,
+        "HOURS_OPEN": null,
+        "HOURS_CLOSE": null,
+        "ORG_NAME": "ARC Partner",
+        "ORG_ID": 126165,
+        "MATCH_TYPE": null,
+        "SE_ANNO_CAD_DATA": null,
+        "SUBFACILITY_CODE": "GENPOPSHEL",
+        "ADA_COMPLIANT": null,
+        "PET_ACCOMMODATIONS_CODE": null,
+        "WHEELCHAIR_ACCESSIBLE": null,
+        "LATITUDE": null,
+        "LONGITUDE": null,
+        "GDB_GEOMATTR_DATA": null
+      },
+      "bbox": [
+        -75.4677,
+        40.5922,
+        -75.4677,
+        40.5922
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a253314e13_7b20",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -233,7 +233,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2124625,
+        "objectid": 2124643,
         "SHELTER_ID": 368629,
         "SHELTER_NAME": "Siloam Springs High School",
         "ADDRESS": "700 N Progress Ave",
@@ -269,7 +269,7 @@
   "totalFeatures": 6,
   "numberMatched": 6,
   "numberReturned": 6,
-  "timeStamp": "2026-12-08T03:36:02.055Z",
+  "timeStamp": "2026-12-08T04:35:49.623Z",
   "crs": {
     "type": "name",
     "properties": {
@@ -278,8 +278,8 @@
   },
   "bbox": [
     -108.1048,
-    34.769,
-    -86.2707,
-    39.8097
+    36.1823,
+    -75.4677,
+    40.5922
   ]
 }
