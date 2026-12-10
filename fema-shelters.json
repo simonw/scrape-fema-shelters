@@ -3,7 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a25f328701_3f51",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2600fc6c1_-da9",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -13,7 +13,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2125753,
+        "objectid": 2125758,
         "SHELTER_ID": 368629,
         "SHELTER_NAME": "Siloam Springs High School",
         "ADDRESS": "700 N Progress Ave",
@@ -47,7 +47,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a25f328701_3f52",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2600fc6c1_-da8",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -57,7 +57,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2125754,
+        "objectid": 2125759,
         "SHELTER_ID": 368632,
         "SHELTER_NAME": "Fuente de Vida Church",
         "ADDRESS": "729 St John St",
@@ -91,7 +91,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a25f328701_3f53",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2600fc6c1_-da7",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -101,7 +101,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2125755,
+        "objectid": 2125760,
         "SHELTER_ID": 368580,
         "SHELTER_NAME": "McGee Park",
         "ADDRESS": "41 Road 5568",
@@ -135,51 +135,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a25f328701_3f54",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.6996,
-          32.4188
-        ]
-      },
-      "geometry_name": "SHAPE",
-      "properties": {
-        "objectid": 2125756,
-        "SHELTER_ID": 368634,
-        "SHELTER_NAME": "Butler Chapel AME Zion Church",
-        "ADDRESS": "1002 N Church St",
-        "CITY": "Tuskgee",
-        "STATE": "AL",
-        "ZIP": "36083",
-        "SHELTER_STATUS": "OPEN",
-        "EVACUATION_CAPACITY": null,
-        "POST_IMPACT_CAPACITY": null,
-        "TOTAL_POPULATION": 1,
-        "HOURS_OPEN": null,
-        "HOURS_CLOSE": null,
-        "ORG_NAME": "ARC Partner",
-        "ORG_ID": 126165,
-        "MATCH_TYPE": null,
-        "SE_ANNO_CAD_DATA": null,
-        "SUBFACILITY_CODE": "EVAC",
-        "ADA_COMPLIANT": null,
-        "PET_ACCOMMODATIONS_CODE": null,
-        "WHEELCHAIR_ACCESSIBLE": null,
-        "LATITUDE": null,
-        "LONGITUDE": null,
-        "GDB_GEOMATTR_DATA": null
-      },
-      "bbox": [
-        -85.6996,
-        32.4188,
-        -85.6996,
-        32.4188
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a25f328701_3f55",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2600fc6c1_-da6",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -189,7 +145,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2125757,
+        "objectid": 2125761,
         "SHELTER_ID": 368631,
         "SHELTER_NAME": "New Life Church - Siloam Springs",
         "ADDRESS": "1611 Cheri Whitlock Dr",
@@ -220,12 +176,56 @@
         -94.5194,
         36.1823
       ]
+    },
+    {
+      "type": "Feature",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2600fc6c1_-da5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.6996,
+          32.4188
+        ]
+      },
+      "geometry_name": "SHAPE",
+      "properties": {
+        "objectid": 2125762,
+        "SHELTER_ID": 368634,
+        "SHELTER_NAME": "Butler Chapel AME Zion Church",
+        "ADDRESS": "1002 N Church St",
+        "CITY": "Tuskgee",
+        "STATE": "AL",
+        "ZIP": "36083",
+        "SHELTER_STATUS": "OPEN",
+        "EVACUATION_CAPACITY": null,
+        "POST_IMPACT_CAPACITY": null,
+        "TOTAL_POPULATION": 1,
+        "HOURS_OPEN": null,
+        "HOURS_CLOSE": null,
+        "ORG_NAME": "ARC Partner",
+        "ORG_ID": 126165,
+        "MATCH_TYPE": null,
+        "SE_ANNO_CAD_DATA": null,
+        "SUBFACILITY_CODE": "EVAC",
+        "ADA_COMPLIANT": null,
+        "PET_ACCOMMODATIONS_CODE": null,
+        "WHEELCHAIR_ACCESSIBLE": null,
+        "LATITUDE": null,
+        "LONGITUDE": null,
+        "GDB_GEOMATTR_DATA": null
+      },
+      "bbox": [
+        -85.6996,
+        32.4188,
+        -85.6996,
+        32.4188
+      ]
     }
   ],
   "totalFeatures": 5,
   "numberMatched": 5,
   "numberReturned": 5,
-  "timeStamp": "2026-12-10T12:46:16.218Z",
+  "timeStamp": "2026-12-10T13:14:06.917Z",
   "crs": {
     "type": "name",
     "properties": {
