@@ -3,7 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a26dc8d13f_6804",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a26dc8d13f_6c79",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -13,7 +13,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2126845,
+        "objectid": 2126851,
         "SHELTER_ID": 368632,
         "SHELTER_NAME": "Fuente de Vida Church",
         "ADDRESS": "729 St John St",
@@ -23,7 +23,7 @@
         "SHELTER_STATUS": "OPEN",
         "EVACUATION_CAPACITY": null,
         "POST_IMPACT_CAPACITY": null,
-        "TOTAL_POPULATION": 22,
+        "TOTAL_POPULATION": 10,
         "HOURS_OPEN": null,
         "HOURS_CLOSE": null,
         "ORG_NAME": "ARC Partner",
@@ -47,7 +47,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a26dc8d13f_6805",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a26dc8d13f_6c7a",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -57,7 +57,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2126846,
+        "objectid": 2126852,
         "SHELTER_ID": 368580,
         "SHELTER_NAME": "McGee Park",
         "ADDRESS": "41 Road 5568",
@@ -91,7 +91,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a26dc8d13f_6806",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a26dc8d13f_6c7b",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -101,7 +101,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2126847,
+        "objectid": 2126853,
         "SHELTER_ID": 368631,
         "SHELTER_NAME": "New Life Church - Siloam Springs",
         "ADDRESS": "1611 Cheri Whitlock Dr",
@@ -111,7 +111,7 @@
         "SHELTER_STATUS": "OPEN",
         "EVACUATION_CAPACITY": null,
         "POST_IMPACT_CAPACITY": null,
-        "TOTAL_POPULATION": 13,
+        "TOTAL_POPULATION": 14,
         "HOURS_OPEN": null,
         "HOURS_CLOSE": null,
         "ORG_NAME": "ARC Partner",
@@ -135,7 +135,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a26dc8d13f_6807",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a26dc8d13f_6c7c",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -145,7 +145,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2126848,
+        "objectid": 2126854,
         "SHELTER_ID": 368636,
         "SHELTER_NAME": "Zeal Church",
         "ADDRESS": "755 Citadel Drive West",
@@ -179,7 +179,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a26dc8d13f_6808",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a26dc8d13f_6c7d",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -189,7 +189,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2126849,
+        "objectid": 2126855,
         "SHELTER_ID": 368637,
         "SHELTER_NAME": "Church of LDS",
         "ADDRESS": "220 Bush St",
@@ -199,7 +199,7 @@
         "SHELTER_STATUS": "OPEN",
         "EVACUATION_CAPACITY": null,
         "POST_IMPACT_CAPACITY": null,
-        "TOTAL_POPULATION": 0,
+        "TOTAL_POPULATION": 1,
         "HOURS_OPEN": null,
         "HOURS_CLOSE": null,
         "ORG_NAME": "ARC Partner",
@@ -220,56 +220,12 @@
         -116.1158,
         40.7137
       ]
-    },
-    {
-      "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a26dc8d13f_6809",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.5633,
-          28.788
-        ]
-      },
-      "geometry_name": "SHAPE",
-      "properties": {
-        "objectid": 2126850,
-        "SHELTER_ID": 367839,
-        "SHELTER_NAME": "Nature Coast Community Church",
-        "ADDRESS": "5113 S Suncoast Blvd",
-        "CITY": "Homosassa, FL",
-        "STATE": "FL",
-        "ZIP": "34446",
-        "SHELTER_STATUS": "OPEN",
-        "EVACUATION_CAPACITY": null,
-        "POST_IMPACT_CAPACITY": null,
-        "TOTAL_POPULATION": null,
-        "HOURS_OPEN": null,
-        "HOURS_CLOSE": null,
-        "ORG_NAME": null,
-        "ORG_ID": null,
-        "MATCH_TYPE": null,
-        "SE_ANNO_CAD_DATA": null,
-        "SUBFACILITY_CODE": "EMEREVAC",
-        "ADA_COMPLIANT": "UNK",
-        "PET_ACCOMMODATIONS_CODE": "NONE",
-        "WHEELCHAIR_ACCESSIBLE": "UNK",
-        "LATITUDE": 28.787999,
-        "LONGITUDE": -82.563303,
-        "GDB_GEOMATTR_DATA": null
-      },
-      "bbox": [
-        -82.5633,
-        28.788,
-        -82.5633,
-        28.788
-      ]
     }
   ],
-  "totalFeatures": 6,
-  "numberMatched": 6,
-  "numberReturned": 6,
-  "timeStamp": "2026-12-13T08:16:45.251Z",
+  "totalFeatures": 5,
+  "numberMatched": 5,
+  "numberReturned": 5,
+  "timeStamp": "2026-12-13T08:39:53.488Z",
   "crs": {
     "type": "name",
     "properties": {
@@ -278,7 +234,7 @@
   },
   "bbox": [
     -116.1158,
-    28.788,
+    36.1823,
     -75.4677,
     40.7137
   ]
