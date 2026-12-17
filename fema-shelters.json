@@ -3,7 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2818b1144_3fd0",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2818b1144_469a",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -13,7 +13,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2127737,
+        "objectid": 2127742,
         "SHELTER_ID": 368631,
         "SHELTER_NAME": "New Life Church - Siloam Springs",
         "ADDRESS": "1611 Cheri Whitlock Dr",
@@ -44,12 +44,144 @@
         -94.5194,
         36.1823
       ]
+    },
+    {
+      "type": "Feature",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2818b1144_469b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.1051,
+          44.9195
+        ]
+      },
+      "geometry_name": "SHAPE",
+      "properties": {
+        "objectid": 2127743,
+        "SHELTER_ID": 368638,
+        "SHELTER_NAME": "St James Lutheran Church",
+        "ADDRESS": "460 Annapolis St W",
+        "CITY": "West St Paul",
+        "STATE": "MN",
+        "ZIP": "55118",
+        "SHELTER_STATUS": "OPEN",
+        "EVACUATION_CAPACITY": null,
+        "POST_IMPACT_CAPACITY": null,
+        "TOTAL_POPULATION": 0,
+        "HOURS_OPEN": null,
+        "HOURS_CLOSE": null,
+        "ORG_NAME": "ARC Partner",
+        "ORG_ID": 126165,
+        "MATCH_TYPE": null,
+        "SE_ANNO_CAD_DATA": null,
+        "SUBFACILITY_CODE": "GENPOPSHEL",
+        "ADA_COMPLIANT": null,
+        "PET_ACCOMMODATIONS_CODE": null,
+        "WHEELCHAIR_ACCESSIBLE": null,
+        "LATITUDE": null,
+        "LONGITUDE": null,
+        "GDB_GEOMATTR_DATA": null
+      },
+      "bbox": [
+        -93.1051,
+        44.9195,
+        -93.1051,
+        44.9195
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2818b1144_469c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.5633,
+          28.788
+        ]
+      },
+      "geometry_name": "SHAPE",
+      "properties": {
+        "objectid": 2127744,
+        "SHELTER_ID": 367588,
+        "SHELTER_NAME": "Nature Coast Community Church",
+        "ADDRESS": "5113 S Suncoast Blvd",
+        "CITY": "Homosassa",
+        "STATE": "FL",
+        "ZIP": "34446",
+        "SHELTER_STATUS": "OPEN",
+        "EVACUATION_CAPACITY": null,
+        "POST_IMPACT_CAPACITY": null,
+        "TOTAL_POPULATION": null,
+        "HOURS_OPEN": null,
+        "HOURS_CLOSE": null,
+        "ORG_NAME": null,
+        "ORG_ID": null,
+        "MATCH_TYPE": null,
+        "SE_ANNO_CAD_DATA": null,
+        "SUBFACILITY_CODE": "GENPOPSHEL",
+        "ADA_COMPLIANT": "UNK",
+        "PET_ACCOMMODATIONS_CODE": "NONE",
+        "WHEELCHAIR_ACCESSIBLE": "UNK",
+        "LATITUDE": 28.787999,
+        "LONGITUDE": -82.563303,
+        "GDB_GEOMATTR_DATA": null
+      },
+      "bbox": [
+        -82.5633,
+        28.788,
+        -82.5633,
+        28.788
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2818b1144_469d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4004,
+          28.5499
+        ]
+      },
+      "geometry_name": "SHAPE",
+      "properties": {
+        "objectid": 2127745,
+        "SHELTER_ID": 367526,
+        "SHELTER_NAME": "Brooksville Enrichment Center",
+        "ADDRESS": "800 John Gary Grubbs Blvd",
+        "CITY": "Brooksville",
+        "STATE": "FL",
+        "ZIP": "34601",
+        "SHELTER_STATUS": "OPEN",
+        "EVACUATION_CAPACITY": null,
+        "POST_IMPACT_CAPACITY": null,
+        "TOTAL_POPULATION": 0,
+        "HOURS_OPEN": null,
+        "HOURS_CLOSE": null,
+        "ORG_NAME": null,
+        "ORG_ID": null,
+        "MATCH_TYPE": null,
+        "SE_ANNO_CAD_DATA": null,
+        "SUBFACILITY_CODE": "GENPOPSHEL",
+        "ADA_COMPLIANT": "UNK",
+        "PET_ACCOMMODATIONS_CODE": "NONE",
+        "WHEELCHAIR_ACCESSIBLE": "UNK",
+        "LATITUDE": 28.549854,
+        "LONGITUDE": -82.400377,
+        "GDB_GEOMATTR_DATA": null
+      },
+      "bbox": [
+        -82.4004,
+        28.5499,
+        -82.4004,
+        28.5499
+      ]
     }
   ],
-  "totalFeatures": 1,
-  "numberMatched": 1,
-  "numberReturned": 1,
-  "timeStamp": "2026-12-17T03:36:35.219Z",
+  "totalFeatures": 4,
+  "numberMatched": 4,
+  "numberReturned": 4,
+  "timeStamp": "2026-12-17T04:12:04.592Z",
   "crs": {
     "type": "name",
     "properties": {
@@ -58,8 +190,8 @@
   },
   "bbox": [
     -94.5194,
-    36.1823,
-    -94.5194,
-    36.1823
+    28.5499,
+    -82.4004,
+    44.9195
   ]
 }
