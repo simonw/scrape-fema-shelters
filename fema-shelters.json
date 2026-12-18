@@ -3,27 +3,27 @@
   "features": [
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a286aec916_-3b04",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a286aec916_-33ee",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -94.5194,
-          36.1823
+          -70.5524,
+          44.5528
         ]
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2128006,
-        "SHELTER_ID": 368631,
-        "SHELTER_NAME": "New Life Church - Siloam Springs",
-        "ADDRESS": "1611 Cheri Whitlock Dr",
-        "CITY": "Siloam Springs",
-        "STATE": "AR",
-        "ZIP": "72761",
+        "objectid": 2128011,
+        "SHELTER_ID": 368640,
+        "SHELTER_NAME": "FMR Rumford Elementary School",
+        "ADDRESS": "121 Lincoln Ave",
+        "CITY": "Rumford",
+        "STATE": "ME",
+        "ZIP": "04276",
         "SHELTER_STATUS": "OPEN",
         "EVACUATION_CAPACITY": null,
         "POST_IMPACT_CAPACITY": null,
-        "TOTAL_POPULATION": 8,
+        "TOTAL_POPULATION": 0,
         "HOURS_OPEN": null,
         "HOURS_CLOSE": null,
         "ORG_NAME": "ARC Partner",
@@ -39,149 +39,17 @@
         "GDB_GEOMATTR_DATA": null
       },
       "bbox": [
-        -94.5194,
-        36.1823,
-        -94.5194,
-        36.1823
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a286aec916_-3b03",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.5633,
-          28.788
-        ]
-      },
-      "geometry_name": "SHAPE",
-      "properties": {
-        "objectid": 2128007,
-        "SHELTER_ID": 367588,
-        "SHELTER_NAME": "Nature Coast Community Church",
-        "ADDRESS": "5113 S Suncoast Blvd",
-        "CITY": "Homosassa",
-        "STATE": "FL",
-        "ZIP": "34446",
-        "SHELTER_STATUS": "OPEN",
-        "EVACUATION_CAPACITY": null,
-        "POST_IMPACT_CAPACITY": null,
-        "TOTAL_POPULATION": null,
-        "HOURS_OPEN": null,
-        "HOURS_CLOSE": null,
-        "ORG_NAME": null,
-        "ORG_ID": null,
-        "MATCH_TYPE": null,
-        "SE_ANNO_CAD_DATA": null,
-        "SUBFACILITY_CODE": "GENPOPSHEL",
-        "ADA_COMPLIANT": "UNK",
-        "PET_ACCOMMODATIONS_CODE": "NONE",
-        "WHEELCHAIR_ACCESSIBLE": "UNK",
-        "LATITUDE": 28.787999,
-        "LONGITUDE": -82.563303,
-        "GDB_GEOMATTR_DATA": null
-      },
-      "bbox": [
-        -82.5633,
-        28.788,
-        -82.5633,
-        28.788
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a286aec916_-3b02",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.4004,
-          28.5499
-        ]
-      },
-      "geometry_name": "SHAPE",
-      "properties": {
-        "objectid": 2128008,
-        "SHELTER_ID": 367526,
-        "SHELTER_NAME": "Brooksville Enrichment Center",
-        "ADDRESS": "800 John Gary Grubbs Blvd",
-        "CITY": "Brooksville",
-        "STATE": "FL",
-        "ZIP": "34601",
-        "SHELTER_STATUS": "OPEN",
-        "EVACUATION_CAPACITY": null,
-        "POST_IMPACT_CAPACITY": null,
-        "TOTAL_POPULATION": 0,
-        "HOURS_OPEN": null,
-        "HOURS_CLOSE": null,
-        "ORG_NAME": null,
-        "ORG_ID": null,
-        "MATCH_TYPE": null,
-        "SE_ANNO_CAD_DATA": null,
-        "SUBFACILITY_CODE": "GENPOPSHEL",
-        "ADA_COMPLIANT": "UNK",
-        "PET_ACCOMMODATIONS_CODE": "NONE",
-        "WHEELCHAIR_ACCESSIBLE": "UNK",
-        "LATITUDE": 28.549854,
-        "LONGITUDE": -82.400377,
-        "GDB_GEOMATTR_DATA": null
-      },
-      "bbox": [
-        -82.4004,
-        28.5499,
-        -82.4004,
-        28.5499
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a286aec916_-3b01",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.2212,
-          39.7549
-        ]
-      },
-      "geometry_name": "SHAPE",
-      "properties": {
-        "objectid": 2128009,
-        "SHELTER_ID": 145595,
-        "SHELTER_NAME": "Mt. Enon Baptist Church",
-        "ADDRESS": "1501 W Third Street",
-        "CITY": "Dayton",
-        "STATE": "OH",
-        "ZIP": "45402",
-        "SHELTER_STATUS": "OPEN",
-        "EVACUATION_CAPACITY": 60,
-        "POST_IMPACT_CAPACITY": 30,
-        "TOTAL_POPULATION": 7,
-        "HOURS_OPEN": null,
-        "HOURS_CLOSE": null,
-        "ORG_NAME": "LAKELAND CHAPTER",
-        "ORG_ID": 121527,
-        "MATCH_TYPE": "A",
-        "SE_ANNO_CAD_DATA": null,
-        "SUBFACILITY_CODE": "GENPOPSHEL",
-        "ADA_COMPLIANT": " ",
-        "PET_ACCOMMODATIONS_CODE": " ",
-        "WHEELCHAIR_ACCESSIBLE": " ",
-        "LATITUDE": -87.3617222,
-        "LONGITUDE": 44.84665604,
-        "GDB_GEOMATTR_DATA": null
-      },
-      "bbox": [
-        -84.2212,
-        39.7549,
-        -84.2212,
-        39.7549
+        -70.5524,
+        44.5528,
+        -70.5524,
+        44.5528
       ]
     }
   ],
-  "totalFeatures": 4,
-  "numberMatched": 4,
-  "numberReturned": 4,
-  "timeStamp": "2026-12-18T02:35:23.102Z",
+  "totalFeatures": 1,
+  "numberMatched": 1,
+  "numberReturned": 1,
+  "timeStamp": "2026-12-18T03:13:37.521Z",
   "crs": {
     "type": "name",
     "properties": {
@@ -189,9 +57,9 @@
     }
   },
   "bbox": [
-    -94.5194,
-    28.5499,
-    -82.4004,
-    39.7549
+    -70.5524,
+    44.5528,
+    -70.5524,
+    44.5528
   ]
 }
