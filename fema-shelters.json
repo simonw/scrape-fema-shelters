@@ -3,51 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2886493dc_-412b",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.4004,
-          28.5499
-        ]
-      },
-      "geometry_name": "SHAPE",
-      "properties": {
-        "objectid": 2128050,
-        "SHELTER_ID": 367526,
-        "SHELTER_NAME": "Brooksville Enrichment Center",
-        "ADDRESS": "800 John Gary Grubbs Blvd",
-        "CITY": "Brooksville",
-        "STATE": "FL",
-        "ZIP": "34601",
-        "SHELTER_STATUS": "OPEN",
-        "EVACUATION_CAPACITY": null,
-        "POST_IMPACT_CAPACITY": null,
-        "TOTAL_POPULATION": 0,
-        "HOURS_OPEN": null,
-        "HOURS_CLOSE": null,
-        "ORG_NAME": null,
-        "ORG_ID": null,
-        "MATCH_TYPE": null,
-        "SE_ANNO_CAD_DATA": null,
-        "SUBFACILITY_CODE": "GENPOPSHEL",
-        "ADA_COMPLIANT": "UNK",
-        "PET_ACCOMMODATIONS_CODE": "NONE",
-        "WHEELCHAIR_ACCESSIBLE": "UNK",
-        "LATITUDE": 28.549854,
-        "LONGITUDE": -82.400377,
-        "GDB_GEOMATTR_DATA": null
-      },
-      "bbox": [
-        -82.4004,
-        28.5499,
-        -82.4004,
-        28.5499
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2886493dc_-412a",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2893f4bfd_-1e55",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -57,7 +13,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2128051,
+        "objectid": 2128054,
         "SHELTER_ID": 368640,
         "SHELTER_NAME": "FMR Rumford Elementary School",
         "ADDRESS": "121 Lincoln Ave",
@@ -88,12 +44,56 @@
         -70.5524,
         44.5528
       ]
+    },
+    {
+      "type": "Feature",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2893f4bfd_-1e54",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4004,
+          28.5499
+        ]
+      },
+      "geometry_name": "SHAPE",
+      "properties": {
+        "objectid": 2128055,
+        "SHELTER_ID": 367526,
+        "SHELTER_NAME": "Brooksville Enrichment Center",
+        "ADDRESS": "800 John Gary Grubbs Blvd",
+        "CITY": "Brooksville",
+        "STATE": "FL",
+        "ZIP": "34601",
+        "SHELTER_STATUS": "OPEN",
+        "EVACUATION_CAPACITY": null,
+        "POST_IMPACT_CAPACITY": null,
+        "TOTAL_POPULATION": 0,
+        "HOURS_OPEN": null,
+        "HOURS_CLOSE": null,
+        "ORG_NAME": null,
+        "ORG_ID": null,
+        "MATCH_TYPE": null,
+        "SE_ANNO_CAD_DATA": null,
+        "SUBFACILITY_CODE": "GENPOPSHEL",
+        "ADA_COMPLIANT": "UNK",
+        "PET_ACCOMMODATIONS_CODE": "NONE",
+        "WHEELCHAIR_ACCESSIBLE": "UNK",
+        "LATITUDE": 28.549854,
+        "LONGITUDE": -82.400377,
+        "GDB_GEOMATTR_DATA": null
+      },
+      "bbox": [
+        -82.4004,
+        28.5499,
+        -82.4004,
+        28.5499
+      ]
     }
   ],
   "totalFeatures": 2,
   "numberMatched": 2,
   "numberReturned": 2,
-  "timeStamp": "2026-12-18T12:36:54.133Z",
+  "timeStamp": "2026-12-18T13:09:37.031Z",
   "crs": {
     "type": "name",
     "properties": {
