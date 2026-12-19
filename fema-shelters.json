@@ -3,51 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a28ced52dd_-7594",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.4004,
-          28.5499
-        ]
-      },
-      "geometry_name": "SHAPE",
-      "properties": {
-        "objectid": 2128167,
-        "SHELTER_ID": 367526,
-        "SHELTER_NAME": "Brooksville Enrichment Center",
-        "ADDRESS": "800 John Gary Grubbs Blvd",
-        "CITY": "Brooksville",
-        "STATE": "FL",
-        "ZIP": "34601",
-        "SHELTER_STATUS": "OPEN",
-        "EVACUATION_CAPACITY": null,
-        "POST_IMPACT_CAPACITY": null,
-        "TOTAL_POPULATION": 0,
-        "HOURS_OPEN": null,
-        "HOURS_CLOSE": null,
-        "ORG_NAME": null,
-        "ORG_ID": null,
-        "MATCH_TYPE": null,
-        "SE_ANNO_CAD_DATA": null,
-        "SUBFACILITY_CODE": "GENPOPSHEL",
-        "ADA_COMPLIANT": "UNK",
-        "PET_ACCOMMODATIONS_CODE": "NONE",
-        "WHEELCHAIR_ACCESSIBLE": "UNK",
-        "LATITUDE": 28.549854,
-        "LONGITUDE": -82.400377,
-        "GDB_GEOMATTR_DATA": null
-      },
-      "bbox": [
-        -82.4004,
-        28.5499,
-        -82.4004,
-        28.5499
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a28ced52dd_-7593",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a28ced52dd_-7215",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -57,7 +13,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2128168,
+        "objectid": 2128170,
         "SHELTER_ID": 368640,
         "SHELTER_NAME": "FMR Rumford Elementary School",
         "ADDRESS": "121 Lincoln Ave",
@@ -67,7 +23,7 @@
         "SHELTER_STATUS": "OPEN",
         "EVACUATION_CAPACITY": null,
         "POST_IMPACT_CAPACITY": null,
-        "TOTAL_POPULATION": 2,
+        "TOTAL_POPULATION": 4,
         "HOURS_OPEN": null,
         "HOURS_CLOSE": null,
         "ORG_NAME": "ARC Partner",
@@ -90,10 +46,10 @@
       ]
     }
   ],
-  "totalFeatures": 2,
-  "numberMatched": 2,
-  "numberReturned": 2,
-  "timeStamp": "2026-12-19T07:36:06.733Z",
+  "totalFeatures": 1,
+  "numberMatched": 1,
+  "numberReturned": 1,
+  "timeStamp": "2026-12-19T08:12:13.553Z",
   "crs": {
     "type": "name",
     "properties": {
@@ -101,8 +57,8 @@
     }
   },
   "bbox": [
-    -82.4004,
-    28.5499,
+    -70.5524,
+    44.5528,
     -70.5524,
     44.5528
   ]
