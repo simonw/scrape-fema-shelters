@@ -3,51 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a28bd241ce_2d0e",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -70.5524,
-          44.5528
-        ]
-      },
-      "geometry_name": "SHAPE",
-      "properties": {
-        "objectid": 2128129,
-        "SHELTER_ID": 368640,
-        "SHELTER_NAME": "FMR Rumford Elementary School",
-        "ADDRESS": "121 Lincoln Ave",
-        "CITY": "Rumford",
-        "STATE": "ME",
-        "ZIP": "04276",
-        "SHELTER_STATUS": "OPEN",
-        "EVACUATION_CAPACITY": null,
-        "POST_IMPACT_CAPACITY": null,
-        "TOTAL_POPULATION": 2,
-        "HOURS_OPEN": null,
-        "HOURS_CLOSE": null,
-        "ORG_NAME": "ARC Partner",
-        "ORG_ID": 126165,
-        "MATCH_TYPE": null,
-        "SE_ANNO_CAD_DATA": null,
-        "SUBFACILITY_CODE": "GENPOPSHEL",
-        "ADA_COMPLIANT": null,
-        "PET_ACCOMMODATIONS_CODE": null,
-        "WHEELCHAIR_ACCESSIBLE": null,
-        "LATITUDE": null,
-        "LONGITUDE": null,
-        "GDB_GEOMATTR_DATA": null
-      },
-      "bbox": [
-        -70.5524,
-        44.5528,
-        -70.5524,
-        44.5528
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a28bd241ce_2d0f",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a28bd241ce_306d",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -57,7 +13,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2128130,
+        "objectid": 2128131,
         "SHELTER_ID": 367526,
         "SHELTER_NAME": "Brooksville Enrichment Center",
         "ADDRESS": "800 John Gary Grubbs Blvd",
@@ -88,12 +44,56 @@
         -82.4004,
         28.5499
       ]
+    },
+    {
+      "type": "Feature",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a28bd241ce_306e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.5524,
+          44.5528
+        ]
+      },
+      "geometry_name": "SHAPE",
+      "properties": {
+        "objectid": 2128132,
+        "SHELTER_ID": 368640,
+        "SHELTER_NAME": "FMR Rumford Elementary School",
+        "ADDRESS": "121 Lincoln Ave",
+        "CITY": "Rumford",
+        "STATE": "ME",
+        "ZIP": "04276",
+        "SHELTER_STATUS": "OPEN",
+        "EVACUATION_CAPACITY": null,
+        "POST_IMPACT_CAPACITY": null,
+        "TOTAL_POPULATION": 2,
+        "HOURS_OPEN": null,
+        "HOURS_CLOSE": null,
+        "ORG_NAME": "ARC Partner",
+        "ORG_ID": 126165,
+        "MATCH_TYPE": null,
+        "SE_ANNO_CAD_DATA": null,
+        "SUBFACILITY_CODE": "GENPOPSHEL",
+        "ADA_COMPLIANT": null,
+        "PET_ACCOMMODATIONS_CODE": null,
+        "WHEELCHAIR_ACCESSIBLE": null,
+        "LATITUDE": null,
+        "LONGITUDE": null,
+        "GDB_GEOMATTR_DATA": null
+      },
+      "bbox": [
+        -70.5524,
+        44.5528,
+        -70.5524,
+        44.5528
+      ]
     }
   ],
   "totalFeatures": 2,
   "numberMatched": 2,
   "numberReturned": 2,
-  "timeStamp": "2026-12-19T01:11:28.258Z",
+  "timeStamp": "2026-12-19T01:38:22.582Z",
   "crs": {
     "type": "name",
     "properties": {
