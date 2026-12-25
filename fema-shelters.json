@@ -3,7 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2a9deb053_68a4",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2a9deb053_7157",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -13,7 +13,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2128758,
+        "objectid": 2128767,
         "SHELTER_ID": 367835,
         "SHELTER_NAME": "GC - Rauner Center - Chapter Office",
         "ADDRESS": "2200 W Harrison St",
@@ -47,51 +47,7 @@
     },
     {
       "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2a9deb053_68a5",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -104.8378,
-          39.698
-        ]
-      },
-      "geometry_name": "SHAPE",
-      "properties": {
-        "objectid": 2128759,
-        "SHELTER_ID": 236590,
-        "SHELTER_NAME": "Aurora Hills Middle School",
-        "ADDRESS": "1009 South Uvalda Street",
-        "CITY": "Aurora",
-        "STATE": "CO",
-        "ZIP": "80012",
-        "SHELTER_STATUS": "OPEN",
-        "EVACUATION_CAPACITY": 589,
-        "POST_IMPACT_CAPACITY": 0,
-        "TOTAL_POPULATION": 65,
-        "HOURS_OPEN": null,
-        "HOURS_CLOSE": null,
-        "ORG_NAME": "MILE HIGH CHAPTER",
-        "ORG_ID": 121615,
-        "MATCH_TYPE": "A",
-        "SE_ANNO_CAD_DATA": null,
-        "SUBFACILITY_CODE": "GENPOPSHEL",
-        "ADA_COMPLIANT": " ",
-        "PET_ACCOMMODATIONS_CODE": " ",
-        "WHEELCHAIR_ACCESSIBLE": "YES",
-        "LATITUDE": 39.69799246,
-        "LONGITUDE": -104.8378425,
-        "GDB_GEOMATTR_DATA": null
-      },
-      "bbox": [
-        -104.8378,
-        39.698,
-        -104.8378,
-        39.698
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2a9deb053_68a6",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2a9deb053_7158",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -101,7 +57,7 @@
       },
       "geometry_name": "SHAPE",
       "properties": {
-        "objectid": 2128760,
+        "objectid": 2128768,
         "SHELTER_ID": 367358,
         "SHELTER_NAME": "George Dupuis Rec        ",
         "ADDRESS": "1212 E Pont Des Mouton",
@@ -132,12 +88,56 @@
         -91.9978,
         30.2718
       ]
+    },
+    {
+      "type": "Feature",
+      "id": "FEMANSSOpenShelters.fid-6d9ad17a_1a2a9deb053_7159",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.8378,
+          39.698
+        ]
+      },
+      "geometry_name": "SHAPE",
+      "properties": {
+        "objectid": 2128769,
+        "SHELTER_ID": 236590,
+        "SHELTER_NAME": "Aurora Hills Middle School",
+        "ADDRESS": "1009 South Uvalda Street",
+        "CITY": "Aurora",
+        "STATE": "CO",
+        "ZIP": "80012",
+        "SHELTER_STATUS": "OPEN",
+        "EVACUATION_CAPACITY": 589,
+        "POST_IMPACT_CAPACITY": 0,
+        "TOTAL_POPULATION": 65,
+        "HOURS_OPEN": null,
+        "HOURS_CLOSE": null,
+        "ORG_NAME": "MILE HIGH CHAPTER",
+        "ORG_ID": 121615,
+        "MATCH_TYPE": "A",
+        "SE_ANNO_CAD_DATA": null,
+        "SUBFACILITY_CODE": "GENPOPSHEL",
+        "ADA_COMPLIANT": " ",
+        "PET_ACCOMMODATIONS_CODE": " ",
+        "WHEELCHAIR_ACCESSIBLE": "YES",
+        "LATITUDE": 39.69799246,
+        "LONGITUDE": -104.8378425,
+        "GDB_GEOMATTR_DATA": null
+      },
+      "bbox": [
+        -104.8378,
+        39.698,
+        -104.8378,
+        39.698
+      ]
     }
   ],
   "totalFeatures": 3,
   "numberMatched": 3,
   "numberReturned": 3,
-  "timeStamp": "2026-12-24T23:35:18.911Z",
+  "timeStamp": "2026-12-25T00:27:33.338Z",
   "crs": {
     "type": "name",
     "properties": {
